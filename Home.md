@@ -1,1 +1,56 @@
-Welcome to the EpLibrary wiki!
+## Visual C++ Component Library
+### Project Description
+EpLibrary makes it easier for Visual C++ developers to develop an application. You will no longer have to create the basic functionality over and over again. It's developed in Visual C++ 2008.
+
+### Features
+* **Math Framework**
+  1. Log Operation
+  2. SquareRoot Operation
+  3. Prime Number Operation
+* **Sort**
+  1. Merge Sort
+  2. Insertion Sort
+  3. Quick Sort
+* **Enhanced Binary Search**
+* **Stream Framework** 
+  1. File Stream
+  2. Network Stream
+* **Container Framework**
+  1. ThreadSafeQueue
+  2. Dynamic Array
+  3. Delegate
+* **Simple Debugger Framework**
+  1. Profiler
+  2. Log Outputter
+* **FileSystem Framework**
+  1. Folder Operation
+  2. Properties File Operation
+  3. XML File Operation
+* **Other Frameworks** 
+  1. Mutex
+  2. Semaphore
+  3. CiriticalSectionEx
+  4. Singleton Holder
+  5. Smart Object
+* **Server/Client Template Framework**
+* **System Framework** 
+  1. Console Operation
+  2. DateTime Operation
+  3. Endian Operation
+  4. Registry Operation
+* **Thread System**
+  1. Simple Thread Scheduler
+  2. Thread Class
+  3. Worker Thread System
+
+***
+* _For detailed documentation, please download this full document ([file:EPLibrary Documentation.chm])._
+* If the documentation file is not visible after finishing download,
+  * Solution 1.
+     1. Double-click the .chm file.
+     2. In the Open File-Security Warning dialog box, click to clear the Always ask before opening this file check box.
+     3. Click Open.
+  * Solution 2.
+     1. Right-click the CHM file, and then click Properties.
+     2. Click Unblock.
+     3. Double-click the .chm file to open the file.
