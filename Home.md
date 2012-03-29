@@ -4,8 +4,8 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
 
 ### Features
 * **Math Framework**
-  1. Enhanced Log Operation
-  2. Enhanced SquareRoot Operation
+  1. Enhanced Log Approximation
+  2. Enhanced SquareRoot Approximation
   3. Prime Number Operation
 * **Sort**
   1. Enhanced Merge Sort
