@@ -4,17 +4,19 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
 
 ### Features
 * **Math Framework**
-  1. Log Operation
-  2. SquareRoot Operation
+  1. Enhanced Log Operation
+  2. Enhanced SquareRoot Operation
   3. Prime Number Operation
 * **Sort**
-  1. Merge Sort
-  2. Insertion Sort
-  3. Quick Sort
-* **Enhanced Binary Search**
+  1. Enhanced Merge Sort
+  2. Enhanced Insertion Sort
+  3. Enhanced Quick Sort
+* **Search**
+  1. Enhanced Binary Search
 * **Stream Framework** 
-  1. File Stream
-  2. Network Stream
+  1. Stream  
+  2. File Stream
+  3. Network Stream
 * **Container Framework**
   1. ThreadSafeQueue
   2. Dynamic Array
@@ -22,6 +24,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
 * **Simple Debugger Framework**
   1. Profiler
   2. Log Outputter
+  3. Simple Logger
 * **FileSystem Framework**
   1. Folder Operation
   2. Properties File Operation
