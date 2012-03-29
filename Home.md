@@ -30,8 +30,9 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   1. Mutex
   2. Semaphore
   3. CiriticalSectionEx
-  4. Singleton Holder
-  5. Smart Object
+  4. NoLock
+  5. Singleton Holder
+  6. Smart Object
 * **Server/Client Template Framework**
 * **System Framework** 
   1. Console Operation
