@@ -42,6 +42,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   2. DateTime Operation
   3. Endian Operation
   4. Registry Operation
+  5. Exception Handles
 * **Thread System**
   1. Simple Thread Scheduler
   2. Thread Class
