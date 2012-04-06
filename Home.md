@@ -17,12 +17,12 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   1. Stream  
   2. File Stream
   3. Network Stream
-  4. Memory Enhanced Patricia Tree
-  5. K-ary Tree
 * **Container Framework**
   1. ThreadSafeQueue
   2. Dynamic Array
   3. Delegate
+  4. Memory Enhanced Patricia Tree
+  5. K-ary Tree
 * **Simple Debugger Framework**
   1. Profiler
   2. Log Outputter
