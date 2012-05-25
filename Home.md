@@ -63,5 +63,5 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
      3. Double-click the .chm file to open the file.
 
 ***
-* _Also check on [EpOraLibrary](https://github.com/juhgiyo/EpOraLibrary), if you are interested in Visual C++ OracleDB Development Library that supports easy Oracle Database Operation by C++ code._
-* _Also check on [EpFamvir](https://github.com/juhgiyo/EpFamvir), if you are interested in Visual C++ Software framework that supports data-intensive distributed applications._
+* _Also check out [EpOraLibrary](https://github.com/juhgiyo/EpOraLibrary), if you are interested in Visual C++ OracleDB Development Library that supports easy Oracle Database Operation by C++ code._
+* _Also check out [EpFamvir](https://github.com/juhgiyo/EpFamvir), if you are interested in Visual C++ Software framework that supports data-intensive distributed applications._
