@@ -51,7 +51,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   3. Worker Thread System
 
 ***
-* _For detailed documentation, please download this full document ([EPLibrary Documentation.chm](https://github.com/downloads/juhgiyo/EpLibrary/EPLibrary%20Documentation.chm))._
+* _For detailed documentation, please download this full document ([EpLibrary Documentation.chm](https://github.com/downloads/juhgiyo/EpLibrary/EpLibrary%20Documentation.chm))._
 * If the documentation file is not visible after finishing download,
   * Solution 1.
      1. Double-click the .chm file.
