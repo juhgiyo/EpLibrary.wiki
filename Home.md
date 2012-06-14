@@ -29,7 +29,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   3. Simple Logger
 * **FileSystem Framework**
   1. Folder Operation
-  2. Properties File Operation
+  2. [Properties File Operation]
   3. XML File Operation
 * **Other Frameworks** 
   1. Mutex
