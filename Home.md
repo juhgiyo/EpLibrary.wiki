@@ -40,7 +40,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   6. Smart Object
 * **Server/Client Template Framework**
 * **System Framework** 
-  1. Console Operation
+  1. [Console Operation](https://github.com/juhgiyo/EpLibrary/wiki/Console-Operation)
   2. DateTime Operation
   3. Endian Operation
   4. Registry Operation
