@@ -6,7 +6,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
 * **Math Framework**
   1. Enhanced Log Approximation
   2. [Enhanced SquareRoot Approximation](https://github.com/juhgiyo/EpLibrary/wiki/Enhanced-SquareRoot-Approximation)
-  3. Prime Number Operation
+  3. [Prime Number Operation](https://github.com/juhgiyo/EpLibrary/wiki/Prime-Number-Operation)
 * **Sort**
   1. Enhanced Merge Sort
   2. Enhanced Insertion Sort
