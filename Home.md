@@ -12,7 +12,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   2. Enhanced Insertion Sort
   3. Enhanced Quick Sort
 * **Search**
-  1. Enhanced Binary Search
+  1. [Enhanced Binary Search](https://github.com/juhgiyo/EpLibrary/wiki/Enhanced-Binary-Search)
 * **Stream Framework** 
   1. Stream  
   2. File Stream
