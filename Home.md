@@ -27,7 +27,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
 * **Simple Debugger Framework**
   1. Profiler
   2. Log Outputter
-  3. Simple Logger
+  3. [Simple Logger](https://github.com/juhgiyo/EpLibrary/wiki/Simple-Logger)
 * **FileSystem Framework**
   1. Folder Operation
   2. [Properties File Operation](https://github.com/juhgiyo/EpLibrary/wiki/Properties-File-Operation)
