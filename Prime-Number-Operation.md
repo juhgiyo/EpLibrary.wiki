@@ -4,6 +4,10 @@
     #include "epl.h"
     using namespace epl;
 
-### Giving Command Type1 (Wait until console operation to be done)
-    // 32 bit Square Root approximation
-    unsigned int asqrt = FastSqrt::Sqrt(16);
+### Check if the given number is prime number
+    bool isPrime = PrimeNum::IsPrime(17); // returns true
+    isPrime = PrimeNum::IsPrime(15); // returns false
+
+### Get next coming up prime number of given number
+    unsigned int nextPrime = PrimeNum::NextPrime(15); // returns 17
+    nextPrime = PrimeNum::NextPrime(3); // returns 5
