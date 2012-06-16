@@ -21,7 +21,7 @@
        virtual ~SomeClass();
     };
 
-### Call singleton class
+### Call singleton class for the operation
     void SomeOtherClass::SomeOtherFunc()
     {
        ...
