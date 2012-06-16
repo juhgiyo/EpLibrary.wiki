@@ -25,7 +25,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   4. Memory Enhanced Patricia Tree
   5. K-ary Tree
 * **Simple Debugger Framework**
-  1. Profiler
+  1. [Profiler](https://github.com/juhgiyo/EpLibrary/wiki/Profiler)
   2. Log Outputter
   3. [Simple Logger](https://github.com/juhgiyo/EpLibrary/wiki/Simple-Logger)
 * **FileSystem Framework**
