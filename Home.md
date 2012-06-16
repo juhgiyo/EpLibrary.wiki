@@ -37,7 +37,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   2. Semaphore
   3. CiriticalSectionEx
   4. NoLock
-  5. Singleton Holder
+  5. [Singleton Holder](https://github.com/juhgiyo/EpLibrary/wiki/Singleton-Holder)
   6. Smart Object
 * **Server/Client Template Framework**
 * **System Framework** 
