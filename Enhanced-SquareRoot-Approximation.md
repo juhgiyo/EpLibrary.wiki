@@ -4,6 +4,6 @@
     #include "epl.h"
     using namespace epl;
 
-### Giving Command Type1 (Wait until console operation to be done)
+### Get 32 bit in Square Root Approximation
     // 32 bit Square Root approximation
     unsigned int asqrt = FastSqrt::Sqrt(16);
