@@ -18,7 +18,8 @@
     QuickSort(arr,100, Compare::CompFunc,QSORT_MODE_LOOP);
 
 ### Optimizing Quick Sort
-    /// minSize is the minimum size of array for the quick sort to use the insertion sort
+    /// minSize (the last parameter) is the minimum size of array for the quick sort to use the insertion sort
+    /// minSize is NOT used when the mode is QSORT_MODE_STL
     QuickSort(arr,100, Compare::CompFunc,QSORT_MODE_RECURSIVE,5);
     ...
     QuickSort(arr,100, Compare::CompFunc,QSORT_MODE_LOOP,10);
