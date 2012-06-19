@@ -13,5 +13,5 @@
     MergeSort(arr,100, Compare::CompFunc);
 
 ### Different type of algorithm for sorting the list
-    MergeSort(arr,100, Compare::CompFunc,QSORT_MODE_RECURSIVE);
-    MergeSort(arr,100, Compare::CompFunc,QSORT_MODE_LOOP);
+    MergeSort(arr,100, Compare::CompFunc,MSORT_MODE_RECURSIVE);
+    MergeSort(arr,100, Compare::CompFunc,MSORT_MODE_LOOP);
