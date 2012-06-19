@@ -57,8 +57,9 @@
        ...
        sClass->Release(); // reference count = 2
     }
+    ...
     SomeClass *someClass = new SomeClass(); // reference count = 1
     someClass->Retain();                    // reference count = 2
-    SomeFunc(someClass)
+    SomeFunc(someClass);
     someClass->Release();                   // reference count = 1
     someClass->Release();                   // reference count = 0, and auto-release
