@@ -17,6 +17,7 @@
        MULTI_THREAD,
        SINGLE_THREAD
     }MutualExclusionPolicy;
+    ...
     class SomeClass
     {
        ...
