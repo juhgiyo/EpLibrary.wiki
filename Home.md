@@ -9,9 +9,9 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   3. [Prime Number Operation](https://github.com/juhgiyo/EpLibrary/wiki/Prime-Number-Operation)
   4. [Random Class](https://github.com/juhgiyo/EpLibrary/wiki/Random-Class)
 * **Sort**
-  1. Enhanced Merge Sort
-  2. Enhanced Insertion Sort
-  3. Enhanced Quick Sort
+  1. [Enhanced Merge Sort](https://github.com/juhgiyo/EpLibrary/wiki/Enhanced-Merge-Sort)
+  2. [Enhanced Insertion Sort](https://github.com/juhgiyo/EpLibrary/wiki/Enhanced-Insertion-Sort)
+  3. [Enhanced Quick Sort](https://github.com/juhgiyo/EpLibrary/wiki/Enhanced-Quick-Sort)
 * **Search**
   1. [Enhanced Binary Search](https://github.com/juhgiyo/EpLibrary/wiki/Enhanced-Binary-Search)
 * **Stream Framework** 
