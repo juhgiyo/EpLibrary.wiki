@@ -1,1 +1,107 @@
-test
+## BaseServerWorker Usage
+* Idea of the "BaseServerWorkerSimple" is communicating the packets with the client like ping-pong game.
+* "BaseServerWorkerSimple" CANNOT receive two packets at once from a client.
+* "BaseServerWorkerSimple" must send a packet to the client when received a packet from a client.
+* The client side must be implemented with "BaseClientSimple"
+* Send->Receive->Send->Receive Model
+
+### Packet Declaration
+    // SomePacketInfo.h
+    ...
+    typedef enum _sendPacketType{
+    SEND_PACKET_TYPE_DIDSOMETHING=0,
+    SEND_PACKET_TYPE_DIDSOMETHING2,
+    SEND_PACKET_TYPE_DIDSOMETHING3,
+    }SendPacketType;
+
+    typedef enum _receivePacketType{
+    RECEIVE_PACKET_TYPE_DOSOMETHING=0,
+    RECEIVE_PACKET_TYPE_DOSOMETHING2,
+    RECEIVE_PACKET_TYPE_DOSOMETHING3,
+    }ReceivePacketType;
+
+    struct SendPacket{
+       SendPacketType packetType;
+    };
+
+    struct ReceivePacket{
+       ReceivePacketType packetType;
+       unsigned int magicNum;
+    };
+
+### Linking
+    // SomeServerWorker.h
+    #include "epl.h"
+    #include "SomePacketInfo.h"
+    using namespace epl;
+
+### Server Worker Declaration Example
+    // SomeServerWorker.h
+    class SomeServerWorker:public BaseServerWorkerSimple
+    {
+    public:
+       SomeServerWorker();
+       SomeServerWorker(const SomeServerWorker& b);
+       virtual ~SomeServerWorker();
+       SomeServerWorker & operator=(const SomeServerWorker&b)
+       {
+          if(this!=&b)
+          {
+             BaseServerWorkerSimple::operator =(b);
+          }
+          return *this;
+       }
+    protected:
+       virtual void parsePacket(const Packet &packet);
+    };
+
+   
+### Server Worker Implementation Example
+    // SomeServerWorker.cpp
+    #include "SomeServerWorker.h"
+
+    SomeWorker::SomeWorker():BaseServerWorkerSimple()
+    {
+    }
+    
+    SomeWorker::SomeWorker(const ConverterWorker& b):BaseServerWorkerSimple(b)
+    {
+    }
+
+    SomeWorker::~SomeWorker()
+    {
+    }
+
+    void SomeWorker::parsePacket(const Packet &packet)
+    {
+       //TODO: Parse Packet
+       Packet sendPacket;
+       PacketContainer<SendPacket> packetContainer;
+       PacketContainer<ReceivePacket> container=PacketContainer<ReceivePacket>(reinterpret_cast<const void*>(packet.GetPacket()),packet.GetPacketByteSize(),false);
+       switch(container.GetPacketPtr()->packetType)
+       {
+       case RECEIVE_PACKET_TYPE_DOSOMETHING:
+          packetContainer=PacketContainer<SendPacket>();
+          packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DIDSOMETHING;
+          CString someString=_T("Hello");
+          packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),someString.GetLength()*sizeof(TCHAR));
+          sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
+          Send(sendPacket);
+          break;
+       case RECEIVE_PACKET_TYPE_DOSOMETHING2:
+          PacketProcessor.Process(container.GetPacketPtr()->magicNum);    // Process with received data
+          packetContainer=PacketContainer<SendPacket>();
+          packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DIDSOMETHING2;
+          CString someString=_T("Hello");
+          packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),someString.GetLength()*sizeof(TCHAR));
+          sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
+          Send(sendPacket);
+          break;
+       case RECEIVE_PACKET_TYPE_DOSOMETHING3:
+          ...
+          break;
+       default:
+          //TODO: Message Output for Error
+          break;
+       }
+    }
