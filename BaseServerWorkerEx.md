@@ -34,7 +34,7 @@
     #include "SomePacketInfo.h"
     using namespace epl;
 
-### Server Worker Declaration Example
+### Server Worker Extension Declaration Example
     // SomeServerWorker.h
     class SomeServerWorker:public BaseServerWorkerEx
     {
@@ -55,7 +55,7 @@
     };
 
    
-### Server Worker Implementation Example
+### Server Worker Extension Implementation Example
     // SomeServerWorker.cpp
     #include "SomeServerWorker.h"
 
