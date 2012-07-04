@@ -84,7 +84,7 @@
           packetContainer=PacketContainer<SendPacket>();
           packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DIDSOMETHING;
           CString someString=_T("Hello");
-          packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),someString.GetLength()*sizeof(TCHAR));
+          packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),(someString.GetLength()+1)*sizeof(TCHAR));
           sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
           Send(sendPacket);
           break;
@@ -93,7 +93,7 @@
           packetContainer=PacketContainer<SendPacket>();
           packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DIDSOMETHING2;
           CString someString=_T("Hello");
-          packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),someString.GetLength()*sizeof(TCHAR));
+          packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),(someString.GetLength()+1)*sizeof(TCHAR));
           sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
           Send(sendPacket);
           break;
