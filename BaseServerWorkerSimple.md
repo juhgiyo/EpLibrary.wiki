@@ -2,7 +2,7 @@
 * Idea of the "BaseServerWorkerSimple" is communicating the packets with the client like ping-pong game.
 * "BaseServerWorkerSimple" CANNOT receive two packets at once from a client.
 * "BaseServerWorkerSimple" must send a packet to the client when received a packet from a client.
-* The client side must be implemented with "BaseClientSimple"
+* The client side must be implemented with [BaseClientSimple](https://github.com/juhgiyo/EpLibrary/wiki/BaseClientSimple)
 * Send->Receive->Send->Receive Model
 
 ### Packet Declaration
