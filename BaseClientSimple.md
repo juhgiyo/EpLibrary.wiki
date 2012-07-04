@@ -95,10 +95,6 @@
        case RECEIVE_PACKET_TYPE_DIDSOMETHING3:
           ...
           break;
-       case RECEIVE_PACKET_TYPE_ENDOFPROCESS:
-          // Transmission from the server is done
-          ...
-          break;
        default:
           //TODO: Message Output for Error
           break;
