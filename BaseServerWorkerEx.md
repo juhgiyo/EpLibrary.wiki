@@ -1,9 +1,7 @@
-## BaseServerWorker Usage
-* Idea of the "BaseServerWorkerSimple" is communicating the packets with the client like ping-pong game.
-* "BaseServerWorkerSimple" CANNOT receive two packets at once from a client.
-* "BaseServerWorkerSimple" must send a packet to the client when received a packet from a client.
-* The client side must be implemented with "BaseClientSimple"
-* Send->Receive->Send->Receive Model
+## BaseServerWorker Extension Usage
+* Idea of the "BaseServerWorkerEx" is communicating the packets with the client whatever the way you prefer.
+* The client side must be implemented with "BaseClientEx"
+* Send Receive Independent Model
 
 ### Packet Declaration
     // SomePacketInfo.h
@@ -37,7 +35,7 @@
 
 ### Server Worker Declaration Example
     // SomeServerWorker.h
-    class SomeServerWorker:public BaseServerWorkerSimple
+    class SomeServerWorker:public BaseServerWorkerEx
     {
     public:
        SomeServerWorker();
@@ -47,7 +45,7 @@
        {
           if(this!=&b)
           {
-             BaseServerWorkerSimple::operator =(b);
+             BaseServerWorkerEx::operator =(b);
           }
           return *this;
        }
@@ -60,19 +58,19 @@
     // SomeServerWorker.cpp
     #include "SomeServerWorker.h"
 
-    SomeWorker::SomeWorker():BaseServerWorkerSimple()
+    SomeServerWorker::SomeServerWorker():BaseServerWorkerEx()
     {
     }
     
-    SomeWorker::SomeWorker(const ConverterWorker& b):BaseServerWorkerSimple(b)
+    SomeServerWorker::SomeServerWorker(const ConverterWorker& b):BaseServerWorkerEx(b)
     {
     }
 
-    SomeWorker::~SomeWorker()
+    SomeServerWorker::~SomeServerWorker()
     {
     }
 
-    void SomeWorker::parsePacket(const Packet &packet)
+    void SomeServerWorker::parsePacket(const Packet &packet)
     {
        //TODO: Parse Packet
        Packet sendPacket;
@@ -87,6 +85,10 @@
           packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),someString.GetLength()*sizeof(TCHAR));
           sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
           Send(sendPacket);
+          packetContainer=PacketContainer<SendPacket>();
+          packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_ENDOFPROCESS;
+          sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
+          Send(sendPacket);
           break;
        case RECEIVE_PACKET_TYPE_DOSOMETHING2:
           PacketProcessor.Process(container.GetPacketPtr()->magicNum);    // Process with received data
@@ -94,6 +96,10 @@
           packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DIDSOMETHING2;
           CString someString=_T("Hello");
           packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),someString.GetLength()*sizeof(TCHAR));
+          sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
+          Send(sendPacket);
+          packetContainer=PacketContainer<SendPacket>();
+          packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_ENDOFPROCESS;
           sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
           Send(sendPacket);
           break;
