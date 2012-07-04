@@ -103,3 +103,32 @@
           break;
        }
     }
+
+### Client Connect/Disconnect Example
+ 
+    #include "SomeClient.h"
+    SomeClient m_client;
+    ...
+    m_client.SetHostName(_T("11.222.33.44"));
+    m_client.SetPort(_T("1020")); // Must be same as server side port setting, but this must be done before connecting to server
+    if(m_client.Connect())
+    {
+       // connected to server
+       PacketContainer<SendPacket> packetContainer=PacketContainer<SendPacket>();
+       packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DOSOMETHING;
+       Packet sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
+	if(!m_client.Send(sendPacket))
+        {
+           // send failed
+        }
+    }
+    else
+    {
+       // connection failed
+    }
+
+    ...
+    if(m_client.IsConnected()) // check if connected to server
+    {
+       m_client.Disconnect();  // Disconnect from the server
+    }
