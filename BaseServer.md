@@ -5,7 +5,7 @@
     #include "epl.h"
     #include "SomeServerWorker.h"
     using namespace epl;
-* _For SomeServerWorker.h implementation, please see [BaseServerWorkerEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerEx)_
+* _For SomeServerWorker.h implementation, please see [BaseServerWorkerEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerEx) or [BaseServerWorkerSimple](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerSimple)_
 
 ### Server Declaration Example
     class SomeServer : public BaseServer
