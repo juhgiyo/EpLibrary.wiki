@@ -3,7 +3,6 @@
 ### Linking
     // SomeServer.h
     #include "epl.h"
-    #include "SomeServerWorker.h"
     using namespace epl;
 * _For SomeServerWorker.h implementation, please see [BaseServerWorkerEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerEx) or [BaseServerWorkerSimple](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerSimple)_
 
@@ -24,6 +23,7 @@
    
 ### Server Implementation Example
     #include "SomeServer.h"
+    #include "SomeServerWorker.h"
     SomeServer::SomeServer(const TCHAR * port) :BaseServer(port)
     {
     }
