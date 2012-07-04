@@ -1,6 +1,6 @@
 ## BaseServerWorker Extension Usage
 * Idea of the "BaseServerWorkerEx" is communicating the packets with the client whatever the way you prefer.
-* The client side must be implemented with "BaseClientEx"
+* The client side must be implemented with [BaseClientEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseClientEx)
 * Send Receive Independent Model
 
 ### Packet Declaration
