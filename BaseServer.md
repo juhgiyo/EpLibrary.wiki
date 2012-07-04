@@ -4,7 +4,7 @@
     // SomeServer.h
     #include "epl.h"
     using namespace epl;
-* _For SomeServerWorker.h implementation, please see [BaseServerWorkerEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerEx) or [BaseServerWorkerSimple](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerSimple)_
+
 
 ### Server Declaration Example
     class SomeServer : public BaseServer
@@ -42,3 +42,4 @@
        // this will automatically deleted when Server stops or Client disconnects
        return new SomeServerWorker();
     }
+* _For SomeServerWorker.h implementation, please see [BaseServerWorkerEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerEx) or [BaseServerWorkerSimple](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerSimple)_
