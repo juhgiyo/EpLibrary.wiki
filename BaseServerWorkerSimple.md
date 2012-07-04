@@ -1,4 +1,4 @@
-## BaseServerWorker Usage
+## Simple BaseServerWorker Usage
 * Idea of the "BaseServerWorkerSimple" is communicating the packets with the client like ping-pong game.
 * "BaseServerWorkerSimple" CANNOT receive two packets at once from a client.
 * "BaseServerWorkerSimple" must send a packet to the client when received a packet from a client.
