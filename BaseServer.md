@@ -8,7 +8,6 @@
 * _For SomeServerWorker.h implementation, please see [BaseServerWorkerEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerEx)_
 
 ### Server Declaration Example
-  1. Subclass the BaseServer
     class SomeServer : public BaseServer
     {
     public:
