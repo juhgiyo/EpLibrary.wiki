@@ -43,3 +43,24 @@
        return new SomeServerWorker();
     }
 * _For SomeServerWorker.h implementation, please see [BaseServerWorkerEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerEx) or [BaseServerWorkerSimple](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerSimple)_
+
+### Server Start/Stop Example
+ 
+    #include "SomeServer.h"
+    SomeServer m_server;
+    ...
+    m_server.SetPort(_T("1020")); // Optional, but this must be done before starting the server
+    if(m_server.StartServer())
+    {
+       // server started
+    }
+    else
+    {
+       // server failed starting
+    }
+
+    ...
+    if(m_server.IsServerStarted()) // check if server is started
+    {
+       m_server.StopServer();  // Disconnect all clients connected and stop listening
+    }
