@@ -117,7 +117,7 @@
        PacketContainer<SendPacket> packetContainer=PacketContainer<SendPacket>();
        packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DOSOMETHING;
        Packet sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
-	if(!m_client.Send(sendPacket))
+        if(!m_client.Send(sendPacket))
         {
            // send failed
         }
