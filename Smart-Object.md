@@ -1,4 +1,4 @@
-## Console Operation Usage
+## Smart Object Usage
 
 ### Linking
     #include "epl.h"
