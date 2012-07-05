@@ -1,4 +1,4 @@
-## Console Operation Usage
+## Semaphore Usage
 
 ### Linking
     #include "epl.h"
