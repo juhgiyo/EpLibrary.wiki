@@ -1,4 +1,4 @@
-## Random Class
+## Random Class Usage
 
 ### Linking
     #include "epl.h"
