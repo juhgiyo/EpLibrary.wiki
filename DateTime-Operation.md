@@ -7,13 +7,13 @@
 ### Get Current DateTime
     SYSTEMTIME curDateTime = DateTimeHelper::GetCurrentDateTime();
 
-### Get Difference between two SystemTime in microsecond
+### Get Difference between two SystemTimes in microsecond
     SYSTEMTIME startTime = DateTimeHelper::GetCurrentDateTime();
     ...
     SYSTEMTIME endTime = DateTimeHelper::GetCurrentDateTime();
     __int64 diffTime = DateTimeHelper::Diff(endTime, startTime);
 
-### Get Absolute Difference between two SystemTime in microsecond
+### Get Absolute Difference between two SystemTimes in microsecond
     SYSTEMTIME startTime = DateTimeHelper::GetCurrentDateTime();
     ...
     SYSTEMTIME endTime = DateTimeHelper::GetCurrentDateTime();
