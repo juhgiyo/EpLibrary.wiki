@@ -62,7 +62,9 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
      1. Right-click the CHM file, and then click Properties.
      2. Click Unblock.
      3. Double-click the .chm file to open the file.
+
 ***
+
 ### For Visual Studio 2010
   1. Open the "EpLibrary.sln" with Visual Studio 2010 and upgrade the project.
   2. Compile the project with Visual Studio 2010
