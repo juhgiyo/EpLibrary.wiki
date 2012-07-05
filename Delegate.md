@@ -81,4 +81,4 @@
 ### Run the Delegate
     int retVal=delContainer(_T("hello"));
     int retVal2=delContainer3();
-
+* _Note that the value returned will be the value returned from the last function of the Delegate_
