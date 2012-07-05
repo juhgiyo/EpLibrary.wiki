@@ -23,7 +23,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   2. Dynamic Array
   3. Delegate
   4. Memory Enhanced Patricia Tree
-  5. K-ary Heap
+  5. [K-ary Heap](https://github.com/juhgiyo/EpLibrary/wiki/Kary-Heap)
 * **Simple Debugger Framework**
   1. [Profiler](https://github.com/juhgiyo/EpLibrary/wiki/Profiler)
   2. Log Outputter
