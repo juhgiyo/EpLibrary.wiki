@@ -1,6 +1,6 @@
 ## Delegate
 * Idea of the "Delegate" came up from [C# Delegate](http://msdn.microsoft.com/en-US/library/ms173172).
-* However "Delegate" in EpLibrary is limited to the functions with no parameter or one parameter.
+* However "Delegate" in EpLibrary only supports the functions with no parameter or one parameter.
 
 ### Linking
     #include "epl.h"
