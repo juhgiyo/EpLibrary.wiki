@@ -82,3 +82,12 @@
     int retVal=delContainer(_T("hello"));
     int retVal2=delContainer3();
 * _Note that the value returned will be the value returned from the last function of the Delegate_
+
+### Clear the all functions in the Delegate
+    delContainer.Clear();
+
+### Check if the Delegate is empty
+    bool isEmpty = delContainer.IsEmpty();
+
+### Get the number functions in the Delegate
+    unsigned int functionCount= delContainer.Size();
