@@ -33,13 +33,6 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   2. [Properties File Operation](https://github.com/juhgiyo/EpLibrary/wiki/Properties-File-Operation)
   3. [XML File Operation](https://github.com/juhgiyo/EpLibrary/wiki/XML-File-Operation)
   4. [Text File Operation](https://github.com/juhgiyo/EpLibrary/wiki/Text-File-Operation)
-* **Other Frameworks** 
-  1. [Mutex](https://github.com/juhgiyo/EpLibrary/wiki/Mutex)
-  2. [Semaphore](https://github.com/juhgiyo/EpLibrary/wiki/Semaphore)
-  3. [CiriticalSectionEx](https://github.com/juhgiyo/EpLibrary/wiki/CiriticalSectionEx)
-  4. [NoLock](https://github.com/juhgiyo/EpLibrary/wiki/NoLock)
-  5. [Singleton Holder](https://github.com/juhgiyo/EpLibrary/wiki/Singleton-Holder)
-  6. [Smart Object](https://github.com/juhgiyo/EpLibrary/wiki/Smart-Object)
 * **Server/Client Template Framework**
   * **Server Side**
      1. [BaseServer](https://github.com/juhgiyo/EpLibrary/wiki/BaseServer)
@@ -58,6 +51,13 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   1. Simple Thread Scheduler
   2. Thread Class
   3. Worker Thread System
+* **Other Frameworks** 
+  1. [Mutex](https://github.com/juhgiyo/EpLibrary/wiki/Mutex)
+  2. [Semaphore](https://github.com/juhgiyo/EpLibrary/wiki/Semaphore)
+  3. [CiriticalSectionEx](https://github.com/juhgiyo/EpLibrary/wiki/CiriticalSectionEx)
+  4. [NoLock](https://github.com/juhgiyo/EpLibrary/wiki/NoLock)
+  5. [Singleton Holder](https://github.com/juhgiyo/EpLibrary/wiki/Singleton-Holder)
+  6. [Smart Object](https://github.com/juhgiyo/EpLibrary/wiki/Smart-Object)
 
 ***
 * _For detailed documentation, please download this full document ([EpLibrary Documentation.chm](https://github.com/downloads/juhgiyo/EpLibrary/EpLibrary%20Documentation.chm))._
