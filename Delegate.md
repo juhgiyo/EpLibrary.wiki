@@ -1,6 +1,7 @@
 ## Delegate
 * Idea of the "Delegate" came up from [C# Delegate](http://msdn.microsoft.com/en-US/library/ms173172).
 * However "Delegate" in EpLibrary only supports the functions with no parameter or one parameter.
+* If you add functions to the Delegate, the functions will be queued in chronological order.
 
 ### Linking
     #include "epl.h"
@@ -90,4 +91,4 @@
     bool isEmpty = delContainer.IsEmpty();
 
 ### Get the number functions in the Delegate
-    unsigned int functionCount= delContainer.Size();
+    unsigned int functionCount = delContainer.Size();
