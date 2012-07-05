@@ -104,6 +104,7 @@
        }
     }
 * * _Note that each "parsePacket" function runs in different thread._
+
 ### Client Connect/Disconnect Example
  
     #include "SomeClient.h"
