@@ -112,3 +112,4 @@
           break;
        }
     }
+* * _Note that each "parsePacket" function runs in different thread._
