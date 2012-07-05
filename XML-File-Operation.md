@@ -89,4 +89,4 @@
     xmlFile->SaveToFile(xmlOutputFileName);	
     delete[] format;
     return xmlFile->GetXML();
-
+* _For detailed XML usage, please see [XMLite](http://www.codeproject.com/Articles/3426/XMLite-simple-XML-parser) (especially "XNode" part.)_
