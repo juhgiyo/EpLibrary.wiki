@@ -7,94 +7,79 @@
     ...
     using namespace epl;
 
-### Simple Client Declaration Example
-    // SomeClient.h
-    class SomeClient:public BaseClientSimple
+### Test Function Declaration
+    int SomeFunc(TCHAR *name)
     {
+       return 0;
+    }
+
+    int SomeFunc2(TCHAR *name)
+    {
+       return 1;
+    }
+
+    int SomeFunc3()
+    {
+       return 0;
+    }
+
+    int SomeFunc4()
+    {
+       return 1;
+    }
+
+    class A{
     public:
-       SomeClient();
-       SomeClient(const SomeClient& b);
-       virtual ~SomeClient();
-       SomeClient & operator=(const SomeClient&b)
+       static int Test(TCHAR* name)
        {
-          return *this;
+          return 3;
        }
-       virtual void parsePacket(const Packet &packet );
+       static int Test2()
+       {
+          return 4;
+       }
     };
 
-### Simple Client Implementation Example
-    // SomeClient.cpp
-    SomeClient::SomeClient():BaseClientSimple()
-    {
-    }
-    
-    SomeClient::SomeClient(const SomeClient& b):BaseClientSimple(b)
-    {
-    }
-    
-    SomeClient::~SomeClient()
-    {
-    }
-    
-    void SomeClient::parsePacket(const Packet &packet )
-    {
-       Packet sendPacket;
-       PacketContainer<SendPacket> packetContainer;
-       PacketContainer<ReceivePacket> container=PacketContainer<ReceivePacket>(reinterpret_cast<const void*>(packet.GetPacket()),packet.GetPacketByteSize(),false);
-
-       switch(container.GetPacketPtr()->packetType)
-       {
-       case RECEIVE_PACKET_TYPE_DIDSOMETHING:
-          _tprintf(_T("%s"), (TCHAR*)container.GetArray());
-          packetContainer=PacketContainer<SendPacket>();
-          packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DOSOMETHING2;
-          packetContainer.GetPacketPtr()->magicNum = 2;
-          CString someString=_T("Hello back");
-          packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),(someString.GetLength()+1)*sizeof(TCHAR));
-          sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
-          Send(sendPacket);
-          break;
-       case RECEIVE_PACKET_TYPE_DIDSOMETHING2:
-          _tprintf(_T("%s"), (TCHAR*)container.GetArray());
-          packetContainer=PacketContainer<SendPacket>();
-          packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DOSOMETHING3;
-          packetContainer.GetPacketPtr()->magicNum = 3;
-          CString someString=_T("Hello back");
-          packetContainer.SetArray(reinterpret_cast<const char*>(someString.GetString()),(someString.GetLength()+1)*sizeof(TCHAR));
-          sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
-          Send(sendPacket);
-          break;
-       case RECEIVE_PACKET_TYPE_DIDSOMETHING3:
-          ...
-          break;
-       default:
-          //TODO: Message Output for Error
-          break;
-       }
-    }
-
-### Client Connect/Disconnect Example
- 
-    #include "SomeClient.h"
-    SomeClient m_client;
+### Delegate Creation
     ...
-    m_client.SetHostName(_T("11.222.33.44"));
-    m_client.SetPort(_T("1020")); // Must be same as server side port setting, but this must be done before connecting to server
-    if(m_client.Connect())
-    {
-       // connected to server
-       PacketContainer<SendPacket> packetContainer=PacketContainer<SendPacket>();
-       packetContainer.GetPacketPtr()->packetType=SEND_PACKET_TYPE_DOSOMETHING;
-       Packet sendPacket=Packet(reinterpret_cast<const void*>(packetContainer.GetPacketPtr()),packetContainer.GetPacketByteSize(),false);
-        if(!m_client.Send(sendPacket))
-        {
-           // send failed
-        }
-    }
-    else
-    {
-       // connection failed
-    }
+    // for functions returning int and takes in TCHAR pointer
+    Delegate<int,TCHAR*> delContainer(SomeFunc); 
+    Delegate<int,TCHAR*> delContainer2(SomeFunc2);
+    Delegate<int> delContainer3(SomeFunc3);
+    Delegate<int> delContainer4(SomeFunc4);
 
-    ...
-* _Also see [C# Delegate]( http://msdn.microsoft.com/en-US/library/ms173172 )_
+### Add class static member function to the Delegate
+    delContainer+=A::Test;
+    delContainer3+=A::Test2;
+
+### Add global function to the Delegate
+    delContainer+=SomeFunc;
+    delContainer3+=SomeFunc3;
+
+### Add another Deleaget object to the Delegate
+    delContainer+=delContainer2;
+    delContainer3+=delContainer4;
+
+### Remove class static member function from the Delegate
+    delContainer==A::Test;
+    delContainer3-=A::Test2;
+* _Note that if there are multiple instances of "A::Test," all instances of "A::Test" in "delContainer" will be deleted_
+* _Same idea holds for "A::Test2"_
+
+### Remove global function from the Delegate
+    delContainer+=SomeFunc;
+    delContainer3+=SomeFunc3;
+* _Note that if there are multiple instances of "SomeFunc," all instances of "SomeFunc" in "delContainer" will be deleted_
+* _Same idea holds for "SomeFunc3"_
+
+### Remove another Deleaget object from the Delegate
+    delContainer-=delContainer2;
+    delContainer3-=delContainer4;
+* _Note that if there are multiple instances of functions of "delContainer2," all instances of functions of "delContainer2" in "delContainer" will be deleted (delContainer2 stays same)_
+* _Same idea holds for "delContainer4"_
+
+### Run the Delegate
+    int retVal=delContainer(_T("hello"));
+    int retVal2=delContainer3();
+
+
