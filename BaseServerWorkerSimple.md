@@ -4,7 +4,7 @@
 * "BaseServerWorkerSimple" must send a packet to the client when received a packet from a client.
 * The client side must be implemented with [BaseClientSimple](https://github.com/juhgiyo/EpLibrary/wiki/BaseClientSimple)
 * Send->Receive->Send->Receive Model
-* _Each parsePacket function runs in different thread._
+* * _Each parsePacket function runs in different thread._
 
 ### Packet Declaration
     // SomePacketInfo.h
