@@ -38,11 +38,11 @@
     unsigned int fileByteSize = FolderHelper::GetActualFileLength(_T("C:\\myText.txt"));
 
 ### Get a module file name in full path
-    EpTString moduleFilePath = FolderHelper::GetModuleFileName();
+    EpTString moduleFilePath = FolderHelper::GetModuleFileName(); // ex. return _T("C:\\MyProgram\\myProgram.exe")
 
 ### Get a module file directory in full path
     // without module file name
-    EpTString moduleFileDirectory = FolderHelper::GetModuleFileDirectory();
+    EpTString moduleFileDirectory = FolderHelper::GetModuleFileDirectory(); // ex. return _T("C:\\MyProgram\\")
 
 ### Get a path only without file name
     TCHAR *someFileName = _T("C:\\MyTempFolder\\myText.txt");
