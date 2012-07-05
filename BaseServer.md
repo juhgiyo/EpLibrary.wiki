@@ -64,3 +64,4 @@
     {
        m_server.StopServer();  // Disconnect all clients connected and stop listening
     }
+* * _Note that a server object creates one listening thread, and for each client connected, the listening thread creates a thread to communicate with the client._
