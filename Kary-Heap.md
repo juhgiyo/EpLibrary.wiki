@@ -4,29 +4,56 @@
     #include "epl.h"
     using namespace epl;
     ...
-    KAryHeap
+    KAryHeap<int,unsigned int> karyHeap;
 
-### Loading From File
-    propertyFile.LoadFromFile(_T("someProperty.properties"));
+### Inserting a node to K-ary Heap
+    karyHeap.Push(-1, 10);
+    karyHeap.Push(0, 5);
+    karyHeap.Push(11, 4);
 
-### Saving To File
-    propertyFile.SaveToFile(_T("someProperty.properties"));
+### Pop the front
+    int retKey;
+    unsigned int retData;
+    karyHeap.Pop(retKey, retData);
 
-### Accessing Properties Type1
-    EpTString valueA;
-    propertyFile.GetProperty(_T("propertyA"), valueA);
+### Get the front
+    int retKey;
+    unsigned int retData;
+    karyHeap.Front(retKey, retData);   
+    ...
+    Pair<int, unsigned int> frontPair = karyHeap.Front();
 
-### Accessing Properties Type2
-    EpTString valueA = propertyFile.GetProperty(_T("propertyA"));
+### Get the data of the node with given key
+    int key = 5;
+    unsigned int data;
+    karyHeap.GetData(key, data); // data will be returned if the key exists
+    ...
+    unsigned int &data = karyHeap.GetData(key); // exception will occur if key does not exist.
+                                                // if you change data after this data in the heap will be changed also.
+    ...
+    unsigned int &data = karyHeap[key];         // exception will occur if key does not exist.
+                                                // if you change data after this data in the heap will be changed also.
 
-### Accessing Properties Type3
-    EpTString valueA =propertyFile[_T("propertyA")];
+### Change the data of the node in the heap
+    int key = 5;
+    unsigned int newData=100;    
+    karyHeap.ChangeData(key, newData); // data with key = 5 will be changed to 100.
 
-### Change Properties Value
-    propertyFile.SetProperty(_T("propertyA"), _T("newValue"));
+### Change the key of the node in the heap
+    int key = 5;
+    int newKey = 10;
+    karyHeap.ChangeKey(key, newKey); // the node with key = 5 will be changed to key = 10.
+                                     // the structure of the heap will be changed too.
 
-### Add New Property
-    propertyFile.AddProperty(_T("newProperty"), _T("newPropertyValue"));
+### Erase a node
+    int key = 5;
+    karyHeap.Erase(key);
 
-### Remove Property
-    propertyFile.RemoveProperty(_T("propertyA"));
+### Clear the heap
+    karyHeap.Clear();
+
+### Check if the heap is empty
+    bool isEmpty = karyHeap.IsEmpty();
+
+### Get the number node in the heap
+    unsigned int nodeCount = karyHeap.Size();
