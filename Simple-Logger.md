@@ -1,4 +1,4 @@
-## Simple Logger
+## Simple Logger Usage
 
 ### Linking
     #include "epl.h"
