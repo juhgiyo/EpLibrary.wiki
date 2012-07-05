@@ -1,4 +1,4 @@
-## Console Operation Usage
+## Critical Section Operation Usage
 
 ### Linking
     #include "epl.h"
