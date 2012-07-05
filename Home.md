@@ -21,7 +21,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
 * **Container Framework**
   1. [ThreadSafeQueue](https://github.com/juhgiyo/EpLibrary/wiki/ThreadSafeQueue)
   2. [Dynamic Array](https://github.com/juhgiyo/EpLibrary/wiki/Dynamic-Array)
-  3. Delegate
+  3. [Delegate](https://github.com/juhgiyo/EpLibrary/wiki/Delegate)
   4. [Memory Enhanced Patricia Tree](https://github.com/juhgiyo/EpLibrary/wiki/Memory-Enhanced-Patricia-Tree)
   5. [K-ary Heap](https://github.com/juhgiyo/EpLibrary/wiki/Kary-Heap)
 * **Simple Debugger Framework**
