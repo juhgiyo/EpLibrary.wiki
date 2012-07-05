@@ -1,4 +1,4 @@
-## Profiler
+## Profiler Usage
 
 ### Linking
     #include "epl.h"
