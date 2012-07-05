@@ -15,7 +15,7 @@
 ### Get all text from text file loaded
     EpTString text = textFile.GetText();
 
-### Set to text file loaded
+### Set the text to text file loaded
     EpTString text = _T("Blah Blah\nBlahBlah\n");
     textFile.SetText(text.c_str());
 
