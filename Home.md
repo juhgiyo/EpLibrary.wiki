@@ -29,9 +29,10 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   2. Log Outputter
   3. [Simple Logger](https://github.com/juhgiyo/EpLibrary/wiki/Simple-Logger)
 * **FileSystem Framework**
-  1. Folder Operation
+  1. [Folder Operation](https://github.com/juhgiyo/EpLibrary/wiki/Folder-Operation)
   2. [Properties File Operation](https://github.com/juhgiyo/EpLibrary/wiki/Properties-File-Operation)
   3. XML File Operation
+  4. Text File Operation
 * **Other Frameworks** 
   1. [Mutex](https://github.com/juhgiyo/EpLibrary/wiki/Mutex)
   2. [Semaphore](https://github.com/juhgiyo/EpLibrary/wiki/Semaphore)
