@@ -28,7 +28,7 @@
        return 1;
     }
 
-    class A{
+    class FunctionHolder{
     public:
        static int Test(TCHAR* name)
        {
@@ -49,8 +49,8 @@
     Delegate<int> delContainer4(SomeFunc4);
 
 ### Add class static member function to the Delegate
-    delContainer+=A::Test;
-    delContainer3+=A::Test2;
+    delContainer+=FunctionHolder::Test;
+    delContainer3+=FunctionHolder::Test2;
 
 ### Add global function to the Delegate
     delContainer+=SomeFunc;
@@ -61,10 +61,10 @@
     delContainer3+=delContainer4;
 
 ### Remove class static member function from the Delegate
-    delContainer==A::Test;
-    delContainer3-=A::Test2;
-* _Note that if there are multiple instances of "A::Test," all instances of "A::Test" in "delContainer" will be deleted_
-* _Same idea holds for "A::Test2"_
+    delContainer==FunctionHolder::Test;
+    delContainer3-=FunctionHolder::Test2;
+* _Note that if there are multiple instances of "FunctionHolder::Test," all instances of "FunctionHolder::Test" in "delContainer" will be deleted_
+* _Same idea holds for "FunctionHolder::Test2"_
 
 ### Remove global function from the Delegate
     delContainer+=SomeFunc;
@@ -81,5 +81,4 @@
 ### Run the Delegate
     int retVal=delContainer(_T("hello"));
     int retVal2=delContainer3();
-
 
