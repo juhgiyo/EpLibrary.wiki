@@ -13,7 +13,7 @@
           //Initialization
           ...
        }
-       SomeClass(const ProfileManager& b):SmartObject(b)
+       SomeClass(const SomeClass& b):SmartObject(b)
        {
           //Initialization by copying
           ...
