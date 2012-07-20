@@ -33,14 +33,6 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   2. [Properties File Operation](https://github.com/juhgiyo/EpLibrary/wiki/Properties-File-Operation)
   3. [XML File Operation](https://github.com/juhgiyo/EpLibrary/wiki/XML-File-Operation)
   4. [Text File Operation](https://github.com/juhgiyo/EpLibrary/wiki/Text-File-Operation)
-* **Server/Client Template Framework**
-  * **Server Side**
-     1. [BaseServer](https://github.com/juhgiyo/EpLibrary/wiki/BaseServer)
-     2. [BaseServerWorkerSimple](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerSimple)
-     3. [BaseServerWorkerEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseServerWorkerEx)
-  * **Client Side**
-     1. [BaseClientSimple](https://github.com/juhgiyo/EpLibrary/wiki/BaseClientSimple)
-     2. [BaseClientEx](https://github.com/juhgiyo/EpLibrary/wiki/BaseClientEx)
 * **System Framework** 
   1. [Console Operation](https://github.com/juhgiyo/EpLibrary/wiki/Console-Operation)
   2. [DateTime Operation](https://github.com/juhgiyo/EpLibrary/wiki/DateTime-Operation)
