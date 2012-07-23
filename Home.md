@@ -41,7 +41,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   5. Exception Handles
 * **Thread System**
   1. Simple Thread Scheduler
-  2. Thread Class
+  2. [Thread Class](https://github.com/juhgiyo/EpLibrary/wiki/Thread-Class)
   3. Worker Thread System
 * **Other Frameworks** 
   1. [Mutex](https://github.com/juhgiyo/EpLibrary/wiki/Mutex)
