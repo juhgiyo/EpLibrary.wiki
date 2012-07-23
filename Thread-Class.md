@@ -61,7 +61,7 @@ By overriding "setArg" function, you can set the member variables when the threa
        int m_runType;
     }
 
-### Override the setup function
+### Override the setup function (Optional)
 Override the "setup" function for preparing the thread function "execute".
 When you "Start" the thread, the "setup" function will run before the "execute" function.
 
