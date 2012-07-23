@@ -22,7 +22,7 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   1. [ThreadSafeQueue](https://github.com/juhgiyo/EpLibrary/wiki/ThreadSafeQueue)
   2. [Dynamic Array](https://github.com/juhgiyo/EpLibrary/wiki/Dynamic-Array)
   3. [Delegate](https://github.com/juhgiyo/EpLibrary/wiki/Delegate)
-  4. [Memory Enhanced Patricia Tree](https://github.com/juhgiyo/EpLibrary/wiki/Memory-Enhanced-Patricia-Tree)
+  4. [Memory Enhanced Patricia Trie](https://github.com/juhgiyo/EpLibrary/wiki/Memory-Enhanced-Patricia-Trie)
   5. [K-ary Heap](https://github.com/juhgiyo/EpLibrary/wiki/Kary-Heap)
 * **Simple Debugger Framework**
   1. [Profiler](https://github.com/juhgiyo/EpLibrary/wiki/Profiler)
