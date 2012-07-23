@@ -122,6 +122,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
 
 ### Suspend/Resume
 "Suspend" should be called only when the thread is in "Running" state.
+
 "Resume" should be called only when the thread is in "Suspended" state.
 
     ...
