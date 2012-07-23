@@ -15,6 +15,7 @@
     }
 
 ### Declare contructors, copy-constructor, copy operator, and destructors
+For "BaseCallbackObject" usage, please see [here]().
 
     class MyThreadClass:public Thread
     {
