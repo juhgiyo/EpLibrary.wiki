@@ -64,6 +64,7 @@ By overriding "setArg" function, you can set the member variables when the threa
 
 ### Override the setup function (Optional)
 Override the "setup" function for preparing the thread function "execute".
+
 When you "Start" the thread, the "setup" function will run before the "execute" function.
 
     class MyThreadClass:public Thread
@@ -80,6 +81,7 @@ When you "Start" the thread, the "setup" function will run before the "execute" 
 
 ### Override the execute function
 Override the "execute" function for your thread function.
+
 When you "Start" the thread, the "execute" function, that you overrode, will run in different thread.
 
     class MyThreadClass:public Thread
