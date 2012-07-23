@@ -167,7 +167,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
 ### Sets
 "SetCallbackObj" function should not be called when the thread is in "Running" state.
 
-For "BaseCallbackObject" usage in detail, please see [here](https://github.com/juhgiyo/EpLibrary/wiki/BaseCallbackObject).
+For "SomeCallBackObject" implementation, please see [here](https://github.com/juhgiyo/EpLibrary/wiki/BaseCallbackObject).
 
     SomeCallBackObject myCallBackObj;
     ...
