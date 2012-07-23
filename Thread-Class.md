@@ -143,7 +143,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
     OR
     ...
     someClass.TerminateAfter(WAITTIME_INFINITE); // Wait for infinite time and then terminate
-    // someClass.TerminateAfter(100);            // Wait For 100 milliseconds and if thread not ended, then terminate
+    // someClass.TerminateAfter(100);            // Wait For 100 milliseconds and if thread not ended, terminate the thread
 
 ### Gets
  
