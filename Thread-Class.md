@@ -109,6 +109,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
     }
 ## MyThreadClass Usage
 * **Creation**
+    
     ...
     MyThreadClass someClass;
     someClass.Start((void*)5); // create and start the thread right away
@@ -126,6 +127,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
     someClass.Resume(); // resume the thread
 
 * **WaitFor**
+
     ...
     someClass.WaitFor(WAITTIME_INFINITE); // wait for infinite time until thread successfully terminates
     ...
@@ -134,6 +136,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
     // someClass.WaitFor(100);            // Wait For 100 milliseconds and if thread not ended, return with error status
     ...
 * **Termination**
+
     ...
     someClass.Terminate(); // unsafe terminate
     ...
@@ -143,6 +146,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
     // someClass.TerminateAfter(100);            // Wait For 100 milliseconds and if thread not ended, then terminate
 
 * **Gets**
+ 
     ...
     ThreadID myThreadId= someClass.GetID();              // returns thread ID ** This is not a handle
     ...
@@ -153,6 +157,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
     BaseCallbackObject * callBackObj = someClass.GetCallbackObj(); // returns the callback object set
 
 * **Sets**
+
     SomeCallBackObject myCallBackObj;
     ...
     someClass.SetCallbackObj(&myCallBackObj); // Sets the callback object
