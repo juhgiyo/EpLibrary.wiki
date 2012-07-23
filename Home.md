@@ -72,4 +72,5 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
 
 ***
 * _Also check out [EpOraLibrary](https://github.com/juhgiyo/EpOraLibrary), if you are interested in Visual C++ OracleDB Development Library that supports easy Oracle Database Operation by C++ code._
+* _Also check out [EpServerEngine](https://github.com/juhgiyo/EpServerEngine), if you are interested in Visual C++ WinSock Server/Client Engine that supports easy Server/Client Application development._
 * _Also check out [EpFamvir](https://github.com/juhgiyo/EpFamvir), if you are interested in Visual C++ Software framework that supports data-intensive distributed applications._
