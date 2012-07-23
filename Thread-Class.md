@@ -15,7 +15,7 @@
     }
 
 ### Declare contructors, copy-constructor, copy operator, and destructors
-For "BaseCallbackObject" usage, please see [here]().
+For "BaseCallbackObject" usage, please see [here](https://github.com/juhgiyo/EpLibrary/wiki/BaseCallbackObject).
 
     class MyThreadClass:public Thread
     {
