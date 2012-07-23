@@ -15,7 +15,7 @@
     }
 
 ### Declare contructors, copy-constructor, copy operator, and destructors
-For "BaseCallbackObject" usage, please see [here](https://github.com/juhgiyo/EpLibrary/wiki/BaseCallbackObject).
+For "BaseCallbackObject" usage in detail, please see [here](https://github.com/juhgiyo/EpLibrary/wiki/BaseCallbackObject).
 
     class MyThreadClass:public Thread
     {
@@ -166,6 +166,8 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
 
 ### Sets
 "SetCallbackObj" function should not be called when the thread is in "Running" state.
+
+For "BaseCallbackObject" usage in detail, please see [here](https://github.com/juhgiyo/EpLibrary/wiki/BaseCallbackObject).
 
     SomeCallBackObject myCallBackObj;
     ...
