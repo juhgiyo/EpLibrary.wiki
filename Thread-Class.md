@@ -1,6 +1,7 @@
 ## Thread Class Usage
 
 ### Linking
+
     #include "epl.h"
     using namespace epl;
 
@@ -13,7 +14,7 @@
        int m_runType;
     }
 
-### Declare contructors and destructors
+### Declare contructors, copy-constructor, copy operator, and destructors
 
     class MyThreadClass:public Thread
     {
@@ -45,32 +46,12 @@
     }
 
 ### Override the setArg function (Optional)
+By overriding "setArg" function, you can set the member variables when the thread starts.
 
     class MyThreadClass:public Thread
     {
     public:
-       MyThreadClass(BaseCallbackObject * callBackObj=NULL) :Thread(callBackObj)
-       {
-          m_runType = 0;
-       }
-
-       MyThreadClass(const MyThreadClass & b) : Thread(b)
-       {
-          m_runType = b.m_runType;
-       }
-
-       MyThreadClass &operator=(const MyThreadClass & b)
-       {
-          if(this!=&b)
-          {
-             Thread::operator =(b);
-             m_runType = b.m_runType;
-          }
-          return *this;
-       }
-
-       virtual ~MyThreadClass() {}
-       ...
+        ...
     private:
        virtual void setArg(void * a)
        {
@@ -80,40 +61,13 @@
        int m_runType;
     }
 
-
 ### Override the execute function
+Override the "execute" function for your thread function.
+When you "Start" the thread, the "execute" function, that you overrode, will run in different thread.
 
     class MyThreadClass:public Thread
     {
-    public:
-       MyThreadClass(BaseCallbackObject * callBackObj=NULL) :Thread(callBackObj)
-       {
-          m_runType = 0;
-       }
-
-       MyThreadClass(const MyThreadClass & b) : Thread(b)
-       {
-          m_runType = b.m_runType;
-       }
-
-       MyThreadClass &operator=(const MyThreadClass & b)
-       {
-          if(this!=&b)
-          {
-             Thread::operator =(b);
-             m_runType = b.m_runType;
-          }
-          return *this;
-       }
-
-       virtual ~MyThreadClass() {}
        ...
-    private:
-       virtual void setArg(void * a)
-       {
-          m_runType = (int)a;
-       }
-  
        virtual void execute()
        {
           int someNum=0;
