@@ -121,12 +121,16 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
     someClass.Resume(); // start the thread
 
 ### Suspend/Resume
+"Suspend" should be called only when the thread is in "Running" state.
+"Resume" should be called only when the thread is in "Suspended" state.
+
     ...
     someClass.Suspend(); // suspend the thread
     ...
     someClass.Resume(); // resume the thread
 
 ### WaitFor
+"WaitFor" should be called only when the thread is in "Running" state.
 
     ...
     someClass.WaitFor(WAITTIME_INFINITE); // wait for infinite time until thread successfully terminates
@@ -136,6 +140,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
     someClass.WaitFor(100);               // Wait For 100 milliseconds and if thread not ended, return with error status
     ...
 ### Termination
+"Terminate" or "TerminateAfter" should be called only when the thread is in "Running" state.
 
     ...
     someClass.Terminate(); // unsafe terminate
@@ -157,6 +162,7 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
     BaseCallbackObject * callBackObj = someClass.GetCallbackObj(); // returns the callback object set
 
 ### Sets
+"SetCallbackObj" function should not be called when the thread is in "Running" state.
 
     SomeCallBackObject myCallBackObj;
     ...
