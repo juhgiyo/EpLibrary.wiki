@@ -15,12 +15,11 @@
     }
 
 ### Declare contructors, copy-constructor, copy operator, and destructors
-For "BaseCallbackObject" usage in detail, please see [here](https://github.com/juhgiyo/EpLibrary/wiki/BaseCallbackObject).
 
     class MyThreadClass:public Thread
     {
     public:
-       MyThreadClass(BaseCallbackObject * callBackObj=NULL) :Thread(callBackObj)
+       MyThreadClass() :Thread()
        {
           m_runType = 0;
        }
@@ -109,6 +108,25 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
  
        int m_runType;
     }
+
+### Override the onTerminated function
+Override the "onTerminated" function for clean up after thread termination.
+
+"onTerminated" will be called after thread absolutely terminated.
+
+"exitCode == 0"  indicates that the thread has been terminated successfully, and "exitCode == 1" indicates that thread has been unsafely terminated.
+
+    class MyThreadClass:public Thread
+    {
+       ...
+       virtual void onTerminated(unsigned long exitCode)
+       {
+          System::OutputDebugString(_T("Thread is terminated!\r\n"));
+       }
+ 
+       int m_runType;
+    }
+
 ## MyThreadClass Usage
 ### Creation
     
