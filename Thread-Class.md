@@ -188,7 +188,7 @@ Get the thread ID of the parent's thread
     ThreadID parentThreadId=someClass.GetParentThreadID(); // returns the thread ID of the parent
 Get the status of the thread
 
-_**- The status will be one of "THREAD_STATUS_STARTED", "THREAD_STATUS_SUSPENDED," and "THREAD_STATUS_TERMINATED."
+_**- The status will be one of "THREAD_STATUS_STARTED", "THREAD_STATUS_SUSPENDED," and "THREAD_STATUS_TERMINATED."**_
 
     ...
     ThreadStatus myThreadStatus = someClass.GetStatus(); // returns the status of the thread
