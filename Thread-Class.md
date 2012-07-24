@@ -175,23 +175,32 @@ _**- "exitCode == 0"  indicates that the thread has been terminated successfully
 
 ### Gets
 Get the ID of the thread
+
     ...
     ThreadID myThreadId= someClass.GetID();              // returns thread ID (** This ID is not a handle)
 Get the thread handle of the parent's thread
+
     ...
     ThreadHandle parentThreadHandle=someClass.GetParentThreadHandle(); // returns the thread handle of the parent
 Get the thread ID of the parent's thread
+
     ...
     ThreadID parentThreadId=someClass.GetParentThreadID(); // returns the thread ID of the parent
 Get the status of the thread
+
+_**- The status will be one of "THREAD_STATUS_STARTED", "THREAD_STATUS_SUSPENDED," and "THREAD_STATUS_TERMINATED."
+
     ...
     ThreadStatus myThreadStatus = someClass.GetStatus(); // returns the status of the thread
 Get the exit code of the thread
+
 _**- 0  indicates that the thread has been terminated successfully, and 1 indicates that thread has been unsafely terminated.**_
+
     ...
     unsigned long exitCode = someClass.GetExitCode(); // returns the exit code of the thread
                                                       // 0 means successful termination, 1 means unsafe termination
 Get the argument of the thread
+
     ...
     void * myArg = someClass.GetArg();                   // returns the argument of thread class
     ...
