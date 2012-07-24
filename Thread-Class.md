@@ -46,7 +46,9 @@
     }
 
 ### Override the setArg function (Optional)
-By overriding "setArg" function, you can set the member variables when the thread "Start"s.
+By overriding "setArg" function, you can set the member variables when the thread "Start".
+
+* "setArg" function will be automatically called, when thread "Start".
 
     class MyThreadClass:public Thread
     {
