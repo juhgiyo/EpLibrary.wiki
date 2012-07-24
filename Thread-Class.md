@@ -114,6 +114,8 @@ _**- When you "Start" the thread, the "execute" function, that you overrode, wil
 ### Override the onTerminated function
 Override the "onTerminated" function for clean up after thread termination.
 
+_**- if isInDeletion is true, then onTerminated is called within destructor!**_
+
 _**- "onTerminated" will be called after thread absolutely terminated.**_
 
 _**- "exitCode == 0"  indicates that the thread has been terminated successfully, and "exitCode == 1" indicates that thread has been unsafely terminated.**_
@@ -121,7 +123,7 @@ _**- "exitCode == 0"  indicates that the thread has been terminated successfully
     class MyThreadClass:public Thread
     {
        ...
-       virtual void onTerminated(unsigned long exitCode)
+       virtual void onTerminated(unsigned long exitCode, bool isInDeletion)
        {
           System::OutputDebugString(_T("MyThreadClass::Thread is terminated!\r\n"));
        }
