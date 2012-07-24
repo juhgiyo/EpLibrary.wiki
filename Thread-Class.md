@@ -66,7 +66,7 @@ _**- "setArg" function will be automatically called, when thread "Start".**_
 ### Override the setup function (Optional)
 Override the "setup" function for preparing the thread function "execute".
 
-When you "Start" the thread, the "setup" function will run before the "execute" function.
+_**- When you "Start" the thread, the "setup" function will run before the "execute" function.**_
 
     class MyThreadClass:public Thread
     {
@@ -83,7 +83,7 @@ When you "Start" the thread, the "setup" function will run before the "execute" 
 ### Override the execute function
 Override the "execute" function for your thread function.
 
-When you "Start" the thread, the "execute" function, that you overrode, will run in different thread.
+_**- When you "Start" the thread, the "execute" function, that you overrode, will run in different thread.**_
 
     class MyThreadClass:public Thread
     {
@@ -114,9 +114,9 @@ When you "Start" the thread, the "execute" function, that you overrode, will run
 ### Override the onTerminated function
 Override the "onTerminated" function for clean up after thread termination.
 
-"onTerminated" will be called after thread absolutely terminated.
+_**- "onTerminated" will be called after thread absolutely terminated.**_
 
-"exitCode == 0"  indicates that the thread has been terminated successfully, and "exitCode == 1" indicates that thread has been unsafely terminated.
+_**- "exitCode == 0"  indicates that the thread has been terminated successfully, and "exitCode == 1" indicates that thread has been unsafely terminated.**_
 
     class MyThreadClass:public Thread
     {
@@ -166,12 +166,12 @@ Override the "onTerminated" function for clean up after thread termination.
 "Terminate" or "TerminateAfter" should be called only when the thread is in "Running" state.
 
     ...
-    someClass.Terminate(); // unsafe terminate
+    someClass.TerminateAfter(WAITTIME_INFINITE); // Wait for infinite time and then terminate
     ...
     OR
     ...
-    someClass.TerminateAfter(WAITTIME_INFINITE); // Wait for infinite time and then terminate
-    // someClass.TerminateAfter(100);            // Wait For 100 milliseconds and if thread not ended, terminate the thread
+    someClass.Terminate(); // unsafe terminate
+    // someClass.TerminateAfter(100);            // Wait For 100 milliseconds and if thread not ended, terminate the thread unsafely
 
 ### Gets
  
@@ -181,14 +181,5 @@ Override the "onTerminated" function for clean up after thread termination.
     ThreadStatus myThreadStatus = someClass.GetStatus(); // returns the status of the thread id
     ...
     void * myArg = someClass.GetArg();                   // returns the argument of thread class
-    ...
-    BaseCallbackObject * callBackObj = someClass.GetCallbackObj(); // returns the callback object set
 
 ### Sets
-"SetCallbackObj" function should not be called when the thread is in "Running" state.
-
-For "SomeCallBackObject" implementation, please see [here](https://github.com/juhgiyo/EpLibrary/wiki/BaseCallbackObject).
-
-    SomeCallBackObject myCallBackObj;
-    ...
-    someClass.SetCallbackObj(&myCallBackObj); // Sets the callback object
