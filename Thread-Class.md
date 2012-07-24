@@ -123,7 +123,7 @@ _**- "exitCode == 0"  indicates that the thread has been terminated successfully
        ...
        virtual void onTerminated(unsigned long exitCode)
        {
-          System::OutputDebugString(_T("Thread is terminated!\r\n"));
+          System::OutputDebugString(_T("MyThreadClass::Thread is terminated!\r\n"));
        }
  
        int m_runType;
