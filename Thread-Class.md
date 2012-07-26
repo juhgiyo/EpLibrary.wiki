@@ -63,23 +63,6 @@ _**- "setArg" function will be automatically called, when thread "Start".**_
        int m_runType;
     }
 
-### Override the setup function (Optional)
-Override the "setup" function for preparing the thread function "execute".
-
-_**- When you "Start" the thread, the "setup" function will run before the "execute" function.**_
-
-    class MyThreadClass:public Thread
-    {
-       ...
-       virtual void setup()
-       {
-          m_runType--;
-       }
- 
-       int m_runType;
-    }
-
-
 ### Override the execute function
 Override the "execute" function for your thread function.
 
