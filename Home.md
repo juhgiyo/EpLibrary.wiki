@@ -43,13 +43,15 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
   1. Simple Thread Scheduler
   2. [Thread Class](https://github.com/juhgiyo/EpLibrary/wiki/Thread-Class)
   3. Worker Thread System
-* **Other Frameworks** 
+* **Lock Framework**
   1. [Mutex](https://github.com/juhgiyo/EpLibrary/wiki/Mutex)
   2. [Semaphore](https://github.com/juhgiyo/EpLibrary/wiki/Semaphore)
   3. [CiriticalSectionEx](https://github.com/juhgiyo/EpLibrary/wiki/CiriticalSectionEx)
   4. [NoLock](https://github.com/juhgiyo/EpLibrary/wiki/NoLock)
-  5. [Singleton Holder](https://github.com/juhgiyo/EpLibrary/wiki/Singleton-Holder)
-  6. [Smart Object](https://github.com/juhgiyo/EpLibrary/wiki/Smart-Object)
+  5. [InterlockedEx](https://github.com/juhgiyo/EpLibrary/wiki/InterlockedEx)
+* **Other Frameworks** 
+  1. [Singleton Holder](https://github.com/juhgiyo/EpLibrary/wiki/Singleton-Holder)
+  2. [Smart Object](https://github.com/juhgiyo/EpLibrary/wiki/Smart-Object)
 
 ***
 * _For detailed documentation, please download this full document ([EpLibrary Documentation.chm](https://github.com/downloads/juhgiyo/EpLibrary/EpLibrary%20Documentation.chm))._
