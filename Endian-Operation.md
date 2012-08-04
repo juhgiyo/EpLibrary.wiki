@@ -5,19 +5,19 @@
     using namespace epl;
 
 ### Swap short
-    short swappedShort = Endian::ShortSwap(unSwappedShort);
+    short swappedShort = Endian::Swap(unSwappedShort);
 
 ### Swap unsigned short
-    unsigned short swappedUShort = Endian::UShortSwap(unSwappedUShort);
+    unsigned short swappedUShort = Endian::Swap(unSwappedUShort);
 
 ### Swap int
-    int swappedInt = Endian::IntSwap(unSwappedInt);
+    int swappedInt = Endian::Swap(unSwappedInt);
 
 ### Swap unsigned int
-    unsigned int swappedUInt = Endian::UIntSwap(unSwappedUInt);
+    unsigned int swappedUInt = Endian::Swap(unSwappedUInt);
 
 ### Swap float
-    float swappedFloat = Endian::FloatSwap(unSwappedFloat);
+    float swappedFloat = Endian::Swap(unSwappedFloat);
 
 ### Swap double
-    double swappedDouble = Endian::DoubleSwap(unSwappedDouble);
+    double swappedDouble = Endian::Swap(unSwappedDouble);
