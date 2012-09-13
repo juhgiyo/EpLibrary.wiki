@@ -66,13 +66,6 @@ EpLibrary makes it easier for Visual C++ developers to develop an application. Y
      3. Double-click the .chm file to open the file.
 
 ***
-
-### For Visual C++ 2010 Project Linking
-  1. Open the "EpLibrary.sln" with Visual Studio 2010 and upgrade the project.
-  2. Compile the project with Visual Studio 2010
-  3. It's ready to use
-
-***
 * _Also check out [EpOraLibrary](https://github.com/juhgiyo/EpOraLibrary), if you are interested in Visual C++ OracleDB Development Library that supports easy Oracle Database Operation by C++ code._
 * _Also check out [EpServerEngine](https://github.com/juhgiyo/EpServerEngine), if you are interested in Visual C++ WinSock Server/Client Engine that supports easy Server/Client Application development._
 * _Also check out [EpFamvir](https://github.com/juhgiyo/EpFamvir), if you are interested in Visual C++ Software framework that supports data-intensive distributed applications._
