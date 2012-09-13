@@ -1,6 +1,6 @@
 ## EpLibrary 2.0 : Visual C++ Utility Library
 ### Project Description
-EpLibrary makes it easier for Visual C++ developers to develop an application. You will no longer have to create the basic functionality over and over again. It's developed in Visual C++ 2008.
+EpLibrary makes it easier for Visual C++ developers to develop an application. You will no longer have to create the basic functionality over and over again. EpLibrary supports Visual C++ 2005/2008/2010.
 
 ### Features
 * **Math Framework**
