@@ -59,4 +59,9 @@
        ...
        pLock->Unlock(); //OR cLock.Unlock();
     }  
-    
+
+### Semaphore Release
+Use with care since by calling this function, the debugger might indicate as deadlock even though it is not.
+    ...
+    pLock->Release( 2 ); // Release the semaphore with given count (2 in this case)
+    ...
